@@ -1,0 +1,11 @@
+parking_id,zone_name,area,total_slots,available_slots,price_per_hour_inr,latitude,longitude,last_updated,verification_status,data_source
+PS001,Illustrative Zone A,Shivajinagar,30,8.0,30,18.5204,73.8567,2026-12-01T10:00:00+05:30,community_reported,simulated
+PS002,Illustrative Zone B,Deccan,25,4.0,25,18.5165,73.841,2026-12-01T09:40:00+05:30,community_reported,simulated
+PS003,Illustrative Zone C,Camp,40,,40,18.513,73.879,2026-12-01T07:30:00+05:30,unverified,simulated
+PS004,Illustrative Zone D,Kothrud,35,15.0,35,18.5074,73.8077,2026-12-01T09:55:00+05:30,community_reported,simulated
+PS005,Illustrative Zone E,Koregaon Park,20,2.0,20,18.5362,73.8939,2026-12-01T09:20:00+05:30,community_reported,simulated
+PS006,Illustrative Zone F,Baner,45,19.0,45,18.559,73.7868,2026-12-01T09:50:00+05:30,operator_sample,simulated
+PS007,Illustrative Zone G,Hadapsar,50,0.0,50,18.5089,73.926,2026-12-01T09:45:00+05:30,community_reported,simulated
+PS008,Illustrative Zone H,Aundh,28,11.0,28,18.558,73.807,2026-12-01T09:35:00+05:30,community_reported,simulated
+PS009,Illustrative Zone I,Viman Nagar,32,7.0,32,18.5679,73.9143,2026-12-01T09:10:00+05:30,community_reported,simulated
+PS010,Illustrative Zone J,Wakad,38,13.0,38,18.599,73.762,2026-12-01T09:58:00+05:30,operator_sample,simulated
